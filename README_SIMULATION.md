@@ -116,4 +116,4 @@ ros2 topic echo /joint_states
 - `ros2 run tf2_ros tf2_echo odom base_link`
 
 ## 9. Notes
-If you plan to continue to hardware later, keep the simulation flow separate from the Pi hardware flow. This file covers only setup through simulation. For hardware-specific instructions, create a separate hardware README later.
+If you plan to continue to hardware later, keep the simulation flow separate from the Pi hardware flow. This file covers only setup through simulation. For hardware-specific instructions, see `README_HARDWARE.md`.

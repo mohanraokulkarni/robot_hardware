@@ -110,6 +110,8 @@ To transition to the real robot, the Raspberry Pi needs specific configurations 
 ## 5. Phase 3: Physical Hardware Launch
 Once the electronics (Battery, Pi, Motor Driver, Motors) are connected.
 
+For the full hardware bringup checklist, Arduino serial setup, launch command, verification steps, and troubleshooting, see `README_HARDWARE.md`.
+
 ### Step 1: Launch Robot Hardware
 ```bash
 ros2 launch articubot_one launch_robot.launch.py
