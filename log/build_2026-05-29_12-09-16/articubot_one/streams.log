@@ -1,0 +1,56 @@
+[0.092s] Invoking command in '/home/livinglabsrpi/robot_ws/build/articubot_one': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/livinglabsrpi/robot_ws/build/articubot_one -- -j4 -l4
+[0.416s] Invoked command in '/home/livinglabsrpi/robot_ws/build/articubot_one' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/livinglabsrpi/robot_ws/build/articubot_one -- -j4 -l4
+[0.459s] Invoking command in '/home/livinglabsrpi/robot_ws/build/articubot_one': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/livinglabsrpi/robot_ws/build/articubot_one
+[0.519s] -- Install configuration: ""
+[0.532s] -- Execute custom install script
+[0.543s] -- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/config/ball_tracker_params_robot.yaml
+[0.555s] -- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/config/ball_tracker_params_sim.yaml
+[0.565s] -- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/config/drive_bot.rviz
+[0.573s] -- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/config/empty.yaml
+[0.577s] -- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/config/gaz_ros2_ctl_use_sim.yaml
+[0.577s] -- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/config/gazebo_params.yaml
+[0.580s] -- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/config/joystick.yaml
+[0.580s] -- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/config/main.rviz
+[0.583s] -- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/config/map.rviz
+[0.584s] -- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/config/mapper_params_online_async.yaml
+[0.584s] -- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/config/my_controllers.yaml
+[0.586s] -- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/config/nav2_params.yaml
+[0.588s] -- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/config/twist_mux.yaml
+[0.590s] -- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/config/view_bot.rviz
+[0.592s] -- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/description/camera.xacro
+[0.594s] -- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/description/depth_camera.xacro
+[0.597s] -- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/description/face.xacro
+[0.597s] -- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/description/gazebo_control.xacro
+[0.598s] -- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/description/inertial_macros.xacro
+[0.600s] -- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/description/lidar.xacro
+[0.601s] -- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/description/robot.urdf.xacro
+[0.603s] -- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/description/robot_core.xacro
+[0.603s] -- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/description/ros2_control.xacro
+[0.604s] -- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/launch/ball_tracker.launch.py
+[0.605s] -- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/launch/camera.launch.py
+[0.607s] -- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/launch/joystick.launch.py
+[0.608s] -- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/launch/launch_robot.launch.py
+[0.609s] -- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/launch/launch_sim.launch.py
+[0.611s] -- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/launch/localization_launch.py
+[0.612s] -- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/launch/navigation_launch.py
+[0.614s] -- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/launch/online_async_launch.py
+[0.615s] -- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/launch/rplidar.launch.py
+[0.616s] -- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/launch/rsp.launch.py
+[0.618s] -- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/worlds/empty.world
+[0.618s] -- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/worlds/obstacles.world
+[0.619s] -- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/ament_index/resource_index/package_run_dependencies/articubot_one
+[0.619s] -- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/ament_index/resource_index/parent_prefix_path/articubot_one
+[0.620s] -- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/environment/ament_prefix_path.sh
+[0.621s] -- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/environment/ament_prefix_path.dsv
+[0.621s] -- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/environment/path.sh
+[0.622s] -- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/environment/path.dsv
+[0.622s] -- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/local_setup.bash
+[0.622s] -- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/local_setup.sh
+[0.623s] -- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/local_setup.zsh
+[0.624s] -- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/local_setup.dsv
+[0.625s] -- Symlinking: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/package.dsv
+[0.676s] -- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/ament_index/resource_index/packages/articubot_one
+[0.699s] -- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/cmake/articubot_oneConfig.cmake
+[0.702s] -- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/cmake/articubot_oneConfig-version.cmake
+[0.705s] -- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/package.xml
+[0.707s] Invoked command in '/home/livinglabsrpi/robot_ws/build/articubot_one' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/livinglabsrpi/robot_ws/build/articubot_one

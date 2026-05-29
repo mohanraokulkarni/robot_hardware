@@ -1,0 +1,357 @@
+[0.000000] (-) TimerEvent: {}
+[0.000695] (articubot_one) JobQueued: {'identifier': 'articubot_one', 'dependencies': OrderedDict()}
+[0.001924] (diffdrive_arduino) JobQueued: {'identifier': 'diffdrive_arduino', 'dependencies': OrderedDict()}
+[0.002674] (serial) JobQueued: {'identifier': 'serial', 'dependencies': OrderedDict()}
+[0.003289] (articubot_one) JobStarted: {'identifier': 'articubot_one'}
+[0.032931] (diffdrive_arduino) JobStarted: {'identifier': 'diffdrive_arduino'}
+[0.055311] (serial) JobStarted: {'identifier': 'serial'}
+[0.082620] (articubot_one) JobProgress: {'identifier': 'articubot_one', 'progress': 'cmake'}
+[0.086034] (articubot_one) JobProgress: {'identifier': 'articubot_one', 'progress': 'build'}
+[0.089358] (articubot_one) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/livinglabsrpi/robot_ws/build/articubot_one', '--', '-j4', '-l4'], 'cwd': '/home/livinglabsrpi/robot_ws/build/articubot_one', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('VSCODE_CWD', '/home/livinglabsrpi'), ('VSCODE_ESM_ENTRYPOINT', 'vs/workbench/api/node/extensionHostProcess'), ('CODEX_CI', '1'), ('LANGUAGE', 'en_IN:en'), ('USER', 'livinglabsrpi'), ('SSH_CLIENT', '10.115.213.18 55424 22'), ('CODEX_INTERNAL_ORIGINATOR_OVERRIDE', 'codex_vscode'), ('VSCODE_NLS_CONFIG', '{"userLocale":"en","osLocale":"en","resolvedLanguage":"en","defaultMessagesFile":"/home/livinglabsrpi/.vscode-server/cli/servers/Stable-8b640eef5a6c6089c029249d48efa5c99adf7d51/server/out/nls.messages.json","locale":"en","availableLanguages":{}}'), ('VSCODE_HANDLES_UNCAUGHT_ERRORS', 'true'), ('XDG_SESSION_TYPE', 'tty'), ('DEBUG', 'release'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('BROWSER', '/home/livinglabsrpi/.vscode-server/cli/servers/Stable-8b640eef5a6c6089c029249d48efa5c99adf7d51/server/bin/helpers/browser.sh'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/livinglabsrpi'), ('VSCODE_RECONNECTION_GRACE_TIME', '10800000'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-a59451df-b4e1-44bc-8be0-c318bcb85c54.sock'), ('ROS_PYTHON_VERSION', '3'), ('PAGER', 'cat'), ('LC_CTYPE', 'C.UTF-8'), ('NO_COLOR', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', ''), ('VSCODE_L10N_BUNDLE_LOCATION', ''), ('APPLICATION_INSIGHTS_NO_STATSBEAT', 'true'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'livinglabsrpi'), ('VSCODE_HANDLES_SIGPIPE', 'true'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('RUST_LOG', 'warn'), ('TERM', 'dumb'), ('XDG_SESSION_ID', '4'), ('VSCODE_CLI_REQUIRE_TOKEN', '17ac8986-d9f7-4d41-969c-32f5f0808988'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/livinglabsrpi/.codex/tmp/arg0/codex-arg0ni6rpF:/home/livinglabsrpi/.vscode-server/cli/servers/Stable-8b640eef5a6c6089c029249d48efa5c99adf7d51/server/bin/remote-cli:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/livinglabsrpi/.vscode-server/extensions/openai.chatgpt-26.519.32039-linux-arm64/bin/linux-aarch64'), ('VSCODE_AGENT_FOLDER', '/home/livinglabsrpi/.vscode-server'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('CODEX_SANDBOX_NETWORK_DISABLED', '1'), ('LANG', 'en_IN'), ('GH_PAGER', 'cat'), ('LS_COLORS', ''), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('ELECTRON_RUN_AS_NODE', '1'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CODEX_THREAD_ID', '019e726d-b867-7b70-823e-dbd3a6f6c373'), ('GIT_PAGER', 'cat'), ('PWD', '/home/livinglabsrpi/robot_ws/build/articubot_one'), ('LC_ALL', 'C.UTF-8'), ('SSH_CONNECTION', '10.115.213.18 55424 10.115.213.44 22'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.097968] (diffdrive_arduino) JobProgress: {'identifier': 'diffdrive_arduino', 'progress': 'cmake'}
+[0.099545] (-) TimerEvent: {}
+[0.102665] (diffdrive_arduino) JobProgress: {'identifier': 'diffdrive_arduino', 'progress': 'build'}
+[0.104223] (diffdrive_arduino) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/livinglabsrpi/robot_ws/build/diffdrive_arduino', '--', '-j4', '-l4'], 'cwd': '/home/livinglabsrpi/robot_ws/build/diffdrive_arduino', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('VSCODE_CWD', '/home/livinglabsrpi'), ('VSCODE_ESM_ENTRYPOINT', 'vs/workbench/api/node/extensionHostProcess'), ('CODEX_CI', '1'), ('LANGUAGE', 'en_IN:en'), ('USER', 'livinglabsrpi'), ('SSH_CLIENT', '10.115.213.18 55424 22'), ('CODEX_INTERNAL_ORIGINATOR_OVERRIDE', 'codex_vscode'), ('VSCODE_NLS_CONFIG', '{"userLocale":"en","osLocale":"en","resolvedLanguage":"en","defaultMessagesFile":"/home/livinglabsrpi/.vscode-server/cli/servers/Stable-8b640eef5a6c6089c029249d48efa5c99adf7d51/server/out/nls.messages.json","locale":"en","availableLanguages":{}}'), ('VSCODE_HANDLES_UNCAUGHT_ERRORS', 'true'), ('XDG_SESSION_TYPE', 'tty'), ('DEBUG', 'release'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('BROWSER', '/home/livinglabsrpi/.vscode-server/cli/servers/Stable-8b640eef5a6c6089c029249d48efa5c99adf7d51/server/bin/helpers/browser.sh'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/livinglabsrpi'), ('VSCODE_RECONNECTION_GRACE_TIME', '10800000'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-a59451df-b4e1-44bc-8be0-c318bcb85c54.sock'), ('ROS_PYTHON_VERSION', '3'), ('PAGER', 'cat'), ('LC_CTYPE', 'C.UTF-8'), ('NO_COLOR', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', ''), ('VSCODE_L10N_BUNDLE_LOCATION', ''), ('APPLICATION_INSIGHTS_NO_STATSBEAT', 'true'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'livinglabsrpi'), ('VSCODE_HANDLES_SIGPIPE', 'true'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('RUST_LOG', 'warn'), ('TERM', 'dumb'), ('XDG_SESSION_ID', '4'), ('VSCODE_CLI_REQUIRE_TOKEN', '17ac8986-d9f7-4d41-969c-32f5f0808988'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/livinglabsrpi/.codex/tmp/arg0/codex-arg0ni6rpF:/home/livinglabsrpi/.vscode-server/cli/servers/Stable-8b640eef5a6c6089c029249d48efa5c99adf7d51/server/bin/remote-cli:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/livinglabsrpi/.vscode-server/extensions/openai.chatgpt-26.519.32039-linux-arm64/bin/linux-aarch64'), ('VSCODE_AGENT_FOLDER', '/home/livinglabsrpi/.vscode-server'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('CODEX_SANDBOX_NETWORK_DISABLED', '1'), ('LANG', 'en_IN'), ('GH_PAGER', 'cat'), ('LS_COLORS', ''), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('ELECTRON_RUN_AS_NODE', '1'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CODEX_THREAD_ID', '019e726d-b867-7b70-823e-dbd3a6f6c373'), ('GIT_PAGER', 'cat'), ('PWD', '/home/livinglabsrpi/robot_ws/build/diffdrive_arduino'), ('LC_ALL', 'C.UTF-8'), ('SSH_CONNECTION', '10.115.213.18 55424 10.115.213.44 22'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.131375] (serial) JobProgress: {'identifier': 'serial', 'progress': 'cmake'}
+[0.131688] (serial) JobProgress: {'identifier': 'serial', 'progress': 'build'}
+[0.132024] (serial) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/livinglabsrpi/robot_ws/build/serial', '--', '-j4', '-l4'], 'cwd': '/home/livinglabsrpi/robot_ws/build/serial', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('VSCODE_CWD', '/home/livinglabsrpi'), ('VSCODE_ESM_ENTRYPOINT', 'vs/workbench/api/node/extensionHostProcess'), ('CODEX_CI', '1'), ('LANGUAGE', 'en_IN:en'), ('USER', 'livinglabsrpi'), ('SSH_CLIENT', '10.115.213.18 55424 22'), ('CODEX_INTERNAL_ORIGINATOR_OVERRIDE', 'codex_vscode'), ('VSCODE_NLS_CONFIG', '{"userLocale":"en","osLocale":"en","resolvedLanguage":"en","defaultMessagesFile":"/home/livinglabsrpi/.vscode-server/cli/servers/Stable-8b640eef5a6c6089c029249d48efa5c99adf7d51/server/out/nls.messages.json","locale":"en","availableLanguages":{}}'), ('VSCODE_HANDLES_UNCAUGHT_ERRORS', 'true'), ('XDG_SESSION_TYPE', 'tty'), ('DEBUG', 'release'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('BROWSER', '/home/livinglabsrpi/.vscode-server/cli/servers/Stable-8b640eef5a6c6089c029249d48efa5c99adf7d51/server/bin/helpers/browser.sh'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/livinglabsrpi'), ('VSCODE_RECONNECTION_GRACE_TIME', '10800000'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-a59451df-b4e1-44bc-8be0-c318bcb85c54.sock'), ('ROS_PYTHON_VERSION', '3'), ('PAGER', 'cat'), ('LC_CTYPE', 'C.UTF-8'), ('NO_COLOR', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', ''), ('VSCODE_L10N_BUNDLE_LOCATION', ''), ('APPLICATION_INSIGHTS_NO_STATSBEAT', 'true'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'livinglabsrpi'), ('VSCODE_HANDLES_SIGPIPE', 'true'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('RUST_LOG', 'warn'), ('TERM', 'dumb'), ('XDG_SESSION_ID', '4'), ('VSCODE_CLI_REQUIRE_TOKEN', '17ac8986-d9f7-4d41-969c-32f5f0808988'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/livinglabsrpi/.codex/tmp/arg0/codex-arg0ni6rpF:/home/livinglabsrpi/.vscode-server/cli/servers/Stable-8b640eef5a6c6089c029249d48efa5c99adf7d51/server/bin/remote-cli:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/livinglabsrpi/.vscode-server/extensions/openai.chatgpt-26.519.32039-linux-arm64/bin/linux-aarch64'), ('VSCODE_AGENT_FOLDER', '/home/livinglabsrpi/.vscode-server'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('CODEX_SANDBOX_NETWORK_DISABLED', '1'), ('LANG', 'en_IN'), ('GH_PAGER', 'cat'), ('LS_COLORS', ''), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('ELECTRON_RUN_AS_NODE', '1'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CODEX_THREAD_ID', '019e726d-b867-7b70-823e-dbd3a6f6c373'), ('GIT_PAGER', 'cat'), ('PWD', '/home/livinglabsrpi/robot_ws/build/serial'), ('LC_ALL', 'C.UTF-8'), ('SSH_CONNECTION', '10.115.213.18 55424 10.115.213.44 22'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.199792] (-) TimerEvent: {}
+[0.300358] (-) TimerEvent: {}
+[0.417665] (serial) StdoutLine: {'line': b'[ 14%] Built target gtest\n'}
+[0.418637] (-) TimerEvent: {}
+[0.418826] (articubot_one) CommandEnded: {'returncode': 0}
+[0.420644] (articubot_one) JobProgress: {'identifier': 'articubot_one', 'progress': 'install'}
+[0.461232] (articubot_one) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/livinglabsrpi/robot_ws/build/articubot_one'], 'cwd': '/home/livinglabsrpi/robot_ws/build/articubot_one', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('VSCODE_CWD', '/home/livinglabsrpi'), ('VSCODE_ESM_ENTRYPOINT', 'vs/workbench/api/node/extensionHostProcess'), ('CODEX_CI', '1'), ('LANGUAGE', 'en_IN:en'), ('USER', 'livinglabsrpi'), ('SSH_CLIENT', '10.115.213.18 55424 22'), ('CODEX_INTERNAL_ORIGINATOR_OVERRIDE', 'codex_vscode'), ('VSCODE_NLS_CONFIG', '{"userLocale":"en","osLocale":"en","resolvedLanguage":"en","defaultMessagesFile":"/home/livinglabsrpi/.vscode-server/cli/servers/Stable-8b640eef5a6c6089c029249d48efa5c99adf7d51/server/out/nls.messages.json","locale":"en","availableLanguages":{}}'), ('VSCODE_HANDLES_UNCAUGHT_ERRORS', 'true'), ('XDG_SESSION_TYPE', 'tty'), ('DEBUG', 'release'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('BROWSER', '/home/livinglabsrpi/.vscode-server/cli/servers/Stable-8b640eef5a6c6089c029249d48efa5c99adf7d51/server/bin/helpers/browser.sh'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/livinglabsrpi'), ('VSCODE_RECONNECTION_GRACE_TIME', '10800000'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-a59451df-b4e1-44bc-8be0-c318bcb85c54.sock'), ('ROS_PYTHON_VERSION', '3'), ('PAGER', 'cat'), ('LC_CTYPE', 'C.UTF-8'), ('NO_COLOR', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', ''), ('VSCODE_L10N_BUNDLE_LOCATION', ''), ('APPLICATION_INSIGHTS_NO_STATSBEAT', 'true'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'livinglabsrpi'), ('VSCODE_HANDLES_SIGPIPE', 'true'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('RUST_LOG', 'warn'), ('TERM', 'dumb'), ('XDG_SESSION_ID', '4'), ('VSCODE_CLI_REQUIRE_TOKEN', '17ac8986-d9f7-4d41-969c-32f5f0808988'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/livinglabsrpi/.codex/tmp/arg0/codex-arg0ni6rpF:/home/livinglabsrpi/.vscode-server/cli/servers/Stable-8b640eef5a6c6089c029249d48efa5c99adf7d51/server/bin/remote-cli:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/livinglabsrpi/.vscode-server/extensions/openai.chatgpt-26.519.32039-linux-arm64/bin/linux-aarch64'), ('VSCODE_AGENT_FOLDER', '/home/livinglabsrpi/.vscode-server'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('CODEX_SANDBOX_NETWORK_DISABLED', '1'), ('LANG', 'en_IN'), ('GH_PAGER', 'cat'), ('LS_COLORS', ''), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('ELECTRON_RUN_AS_NODE', '1'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CODEX_THREAD_ID', '019e726d-b867-7b70-823e-dbd3a6f6c373'), ('GIT_PAGER', 'cat'), ('PWD', '/home/livinglabsrpi/robot_ws/build/articubot_one'), ('LC_ALL', 'C.UTF-8'), ('SSH_CONNECTION', '10.115.213.18 55424 10.115.213.44 22'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.472377] (serial) StdoutLine: {'line': b'[ 28%] Built target gtest_main\n'}
+[0.479388] (serial) StdoutLine: {'line': b'[ 57%] Built target serial\n'}
+[0.485690] (diffdrive_arduino) StdoutLine: {'line': b'[ 50%] Building CXX object CMakeFiles/diffdrive_arduino.dir/hardware/diffbot_system.cpp.o\n'}
+[0.518418] (articubot_one) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[0.524874] (-) TimerEvent: {}
+[0.529058] (articubot_one) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[0.536592] (articubot_one) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/config/ball_tracker_params_robot.yaml\n'}
+[0.548228] (articubot_one) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/config/ball_tracker_params_sim.yaml\n'}
+[0.558760] (articubot_one) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/config/drive_bot.rviz\n'}
+[0.569606] (articubot_one) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/config/empty.yaml\n'}
+[0.578809] (articubot_one) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/config/gaz_ros2_ctl_use_sim.yaml\n'}
+[0.580435] (articubot_one) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/config/gazebo_params.yaml\n'}
+[0.581029] (articubot_one) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/config/joystick.yaml\n'}
+[0.583286] (articubot_one) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/config/main.rviz\n'}
+[0.583816] (articubot_one) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/config/map.rviz\n'}
+[0.586266] (articubot_one) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/config/mapper_params_online_async.yaml\n'}
+[0.587409] (articubot_one) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/config/my_controllers.yaml\n'}
+[0.588439] (articubot_one) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/config/nav2_params.yaml\n'}
+[0.590047] (articubot_one) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/config/twist_mux.yaml\n'}
+[0.591177] (serial) StdoutLine: {'line': b'[ 71%] Built target serial_example\n'}
+[0.592626] (articubot_one) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/config/view_bot.rviz\n'}
+[0.593938] (articubot_one) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/description/camera.xacro\n'}
+[0.596093] (serial) StdoutLine: {'line': b'[100%] Built target serial-test\n'}
+[0.596750] (articubot_one) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/description/depth_camera.xacro\n'}
+[0.597934] (serial) StdoutLine: {'line': b'[ 92%] Built target serial-test-timer\n'}
+[0.599778] (articubot_one) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/description/face.xacro\n'}
+[0.600411] (articubot_one) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/description/gazebo_control.xacro\n'}
+[0.601057] (articubot_one) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/description/inertial_macros.xacro\n'}
+[0.601661] (articubot_one) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/description/lidar.xacro\n'}
+[0.604143] (articubot_one) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/description/robot.urdf.xacro\n'}
+[0.604682] (articubot_one) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/description/robot_core.xacro\n'}
+[0.606324] (articubot_one) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/description/ros2_control.xacro\n'}
+[0.607483] (articubot_one) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/launch/ball_tracker.launch.py\n'}
+[0.608089] (articubot_one) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/launch/camera.launch.py\n'}
+[0.608813] (articubot_one) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/launch/joystick.launch.py\n'}
+[0.610752] (articubot_one) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/launch/launch_robot.launch.py\n'}
+[0.611954] (articubot_one) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/launch/launch_sim.launch.py\n'}
+[0.613041] (articubot_one) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/launch/localization_launch.py\n'}
+[0.614408] (articubot_one) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/launch/navigation_launch.py\n'}
+[0.615613] (articubot_one) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/launch/online_async_launch.py\n'}
+[0.617903] (articubot_one) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/launch/rplidar.launch.py\n'}
+[0.618624] (articubot_one) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/launch/rsp.launch.py\n'}
+[0.619208] (articubot_one) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/worlds/empty.world\n'}
+[0.621275] (articubot_one) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/worlds/obstacles.world\n'}
+[0.621836] (articubot_one) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/ament_index/resource_index/package_run_dependencies/articubot_one\n'}
+[0.622271] (articubot_one) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/ament_index/resource_index/parent_prefix_path/articubot_one\n'}
+[0.622690] (articubot_one) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/environment/ament_prefix_path.sh\n'}
+[0.623700] (articubot_one) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/environment/ament_prefix_path.dsv\n'}
+[0.624242] (-) TimerEvent: {}
+[0.624364] (articubot_one) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/environment/path.sh\n'}
+[0.624852] (articubot_one) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/environment/path.dsv\n'}
+[0.625380] (articubot_one) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/local_setup.bash\n'}
+[0.625742] (articubot_one) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/local_setup.sh\n'}
+[0.626043] (articubot_one) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/local_setup.zsh\n'}
+[0.626344] (articubot_one) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/local_setup.dsv\n'}
+[0.627695] (articubot_one) StdoutLine: {'line': b'-- Symlinking: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/package.dsv\n'}
+[0.676312] (articubot_one) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/ament_index/resource_index/packages/articubot_one\n'}
+[0.680659] (serial) CommandEnded: {'returncode': 0}
+[0.685720] (serial) JobProgress: {'identifier': 'serial', 'progress': 'install'}
+[0.686808] (serial) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/livinglabsrpi/robot_ws/build/serial'], 'cwd': '/home/livinglabsrpi/robot_ws/build/serial', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('VSCODE_CWD', '/home/livinglabsrpi'), ('VSCODE_ESM_ENTRYPOINT', 'vs/workbench/api/node/extensionHostProcess'), ('CODEX_CI', '1'), ('LANGUAGE', 'en_IN:en'), ('USER', 'livinglabsrpi'), ('SSH_CLIENT', '10.115.213.18 55424 22'), ('CODEX_INTERNAL_ORIGINATOR_OVERRIDE', 'codex_vscode'), ('VSCODE_NLS_CONFIG', '{"userLocale":"en","osLocale":"en","resolvedLanguage":"en","defaultMessagesFile":"/home/livinglabsrpi/.vscode-server/cli/servers/Stable-8b640eef5a6c6089c029249d48efa5c99adf7d51/server/out/nls.messages.json","locale":"en","availableLanguages":{}}'), ('VSCODE_HANDLES_UNCAUGHT_ERRORS', 'true'), ('XDG_SESSION_TYPE', 'tty'), ('DEBUG', 'release'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('BROWSER', '/home/livinglabsrpi/.vscode-server/cli/servers/Stable-8b640eef5a6c6089c029249d48efa5c99adf7d51/server/bin/helpers/browser.sh'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/livinglabsrpi'), ('VSCODE_RECONNECTION_GRACE_TIME', '10800000'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-a59451df-b4e1-44bc-8be0-c318bcb85c54.sock'), ('ROS_PYTHON_VERSION', '3'), ('PAGER', 'cat'), ('LC_CTYPE', 'C.UTF-8'), ('NO_COLOR', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', ''), ('VSCODE_L10N_BUNDLE_LOCATION', ''), ('APPLICATION_INSIGHTS_NO_STATSBEAT', 'true'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'livinglabsrpi'), ('VSCODE_HANDLES_SIGPIPE', 'true'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('RUST_LOG', 'warn'), ('TERM', 'dumb'), ('XDG_SESSION_ID', '4'), ('VSCODE_CLI_REQUIRE_TOKEN', '17ac8986-d9f7-4d41-969c-32f5f0808988'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/livinglabsrpi/.codex/tmp/arg0/codex-arg0ni6rpF:/home/livinglabsrpi/.vscode-server/cli/servers/Stable-8b640eef5a6c6089c029249d48efa5c99adf7d51/server/bin/remote-cli:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/livinglabsrpi/.vscode-server/extensions/openai.chatgpt-26.519.32039-linux-arm64/bin/linux-aarch64'), ('VSCODE_AGENT_FOLDER', '/home/livinglabsrpi/.vscode-server'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('CODEX_SANDBOX_NETWORK_DISABLED', '1'), ('LANG', 'en_IN'), ('GH_PAGER', 'cat'), ('LS_COLORS', ''), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('ELECTRON_RUN_AS_NODE', '1'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CODEX_THREAD_ID', '019e726d-b867-7b70-823e-dbd3a6f6c373'), ('GIT_PAGER', 'cat'), ('PWD', '/home/livinglabsrpi/robot_ws/build/serial'), ('LC_ALL', 'C.UTF-8'), ('SSH_CONNECTION', '10.115.213.18 55424 10.115.213.44 22'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.698088] (articubot_one) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/cmake/articubot_oneConfig.cmake\n'}
+[0.703116] (articubot_one) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/cmake/articubot_oneConfig-version.cmake\n'}
+[0.706352] (articubot_one) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/package.xml\n'}
+[0.709059] (articubot_one) CommandEnded: {'returncode': 0}
+[0.724642] (-) TimerEvent: {}
+[0.819313] (articubot_one) JobEnded: {'identifier': 'articubot_one', 'rc': 0}
+[0.825438] (-) TimerEvent: {}
+[0.825651] (serial) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[0.826377] (serial) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[0.827104] (serial) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/serial/lib/libserial.a\n'}
+[0.827568] (serial) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/serial/include/serial/serial.h\n'}
+[0.827991] (serial) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/serial/include/serial/v8stdint.h\n'}
+[0.828429] (serial) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/serial/share/serial/environment/library_path.sh\n'}
+[0.829121] (serial) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/serial/share/serial/environment/library_path.dsv\n'}
+[0.829672] (serial) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/serial/share/ament_index/resource_index/package_run_dependencies/serial\n'}
+[0.830149] (serial) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/serial/share/ament_index/resource_index/parent_prefix_path/serial\n'}
+[0.830618] (serial) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/serial/share/serial/environment/ament_prefix_path.sh\n'}
+[0.831142] (serial) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/serial/share/serial/environment/ament_prefix_path.dsv\n'}
+[0.831584] (serial) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/serial/share/serial/environment/path.sh\n'}
+[0.832033] (serial) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/serial/share/serial/environment/path.dsv\n'}
+[0.832508] (serial) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/serial/share/serial/local_setup.bash\n'}
+[0.833500] (serial) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/serial/share/serial/local_setup.sh\n'}
+[0.834383] (serial) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/serial/share/serial/local_setup.zsh\n'}
+[0.834857] (serial) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/serial/share/serial/local_setup.dsv\n'}
+[0.835266] (serial) StdoutLine: {'line': b'-- Symlinking: /home/livinglabsrpi/robot_ws/install/serial/share/serial/package.dsv\n'}
+[0.835664] (serial) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/serial/share/ament_index/resource_index/packages/serial\n'}
+[0.836265] (serial) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/serial/share/serial/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[0.836828] (serial) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/serial/share/serial/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[0.837435] (serial) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/serial/share/serial/cmake/serialConfig.cmake\n'}
+[0.837928] (serial) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/serial/share/serial/cmake/serialConfig-version.cmake\n'}
+[0.838392] (serial) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/serial/share/serial/package.xml\n'}
+[0.838886] (serial) CommandEnded: {'returncode': 0}
+[0.913523] (serial) JobEnded: {'identifier': 'serial', 'rc': 0}
+[0.925675] (-) TimerEvent: {}
+[1.026224] (-) TimerEvent: {}
+[1.126675] (-) TimerEvent: {}
+[1.227125] (-) TimerEvent: {}
+[1.327577] (-) TimerEvent: {}
+[1.428007] (-) TimerEvent: {}
+[1.528444] (-) TimerEvent: {}
+[1.628929] (-) TimerEvent: {}
+[1.729408] (-) TimerEvent: {}
+[1.829880] (-) TimerEvent: {}
+[1.930342] (-) TimerEvent: {}
+[2.030791] (-) TimerEvent: {}
+[2.131260] (-) TimerEvent: {}
+[2.231720] (-) TimerEvent: {}
+[2.332168] (-) TimerEvent: {}
+[2.432639] (-) TimerEvent: {}
+[2.533194] (-) TimerEvent: {}
+[2.633662] (-) TimerEvent: {}
+[2.734138] (-) TimerEvent: {}
+[2.834609] (-) TimerEvent: {}
+[2.935049] (-) TimerEvent: {}
+[3.035510] (-) TimerEvent: {}
+[3.136035] (-) TimerEvent: {}
+[3.240729] (-) TimerEvent: {}
+[3.341233] (-) TimerEvent: {}
+[3.441791] (-) TimerEvent: {}
+[3.542404] (-) TimerEvent: {}
+[3.643075] (-) TimerEvent: {}
+[3.743751] (-) TimerEvent: {}
+[3.844379] (-) TimerEvent: {}
+[3.945122] (-) TimerEvent: {}
+[4.045718] (-) TimerEvent: {}
+[4.146234] (-) TimerEvent: {}
+[4.246823] (-) TimerEvent: {}
+[4.347381] (-) TimerEvent: {}
+[4.447996] (-) TimerEvent: {}
+[4.548596] (-) TimerEvent: {}
+[4.649195] (-) TimerEvent: {}
+[4.749657] (-) TimerEvent: {}
+[4.850114] (-) TimerEvent: {}
+[4.950582] (-) TimerEvent: {}
+[5.051132] (-) TimerEvent: {}
+[5.151732] (-) TimerEvent: {}
+[5.252306] (-) TimerEvent: {}
+[5.352865] (-) TimerEvent: {}
+[5.453402] (-) TimerEvent: {}
+[5.553925] (-) TimerEvent: {}
+[5.654443] (-) TimerEvent: {}
+[5.754937] (-) TimerEvent: {}
+[5.855442] (-) TimerEvent: {}
+[5.956003] (-) TimerEvent: {}
+[6.056568] (-) TimerEvent: {}
+[6.157114] (-) TimerEvent: {}
+[6.257641] (-) TimerEvent: {}
+[6.358143] (-) TimerEvent: {}
+[6.458630] (-) TimerEvent: {}
+[6.559185] (-) TimerEvent: {}
+[6.659647] (-) TimerEvent: {}
+[6.760635] (-) TimerEvent: {}
+[6.861130] (-) TimerEvent: {}
+[6.961583] (-) TimerEvent: {}
+[7.062044] (-) TimerEvent: {}
+[7.162518] (-) TimerEvent: {}
+[7.263082] (-) TimerEvent: {}
+[7.363638] (-) TimerEvent: {}
+[7.464127] (-) TimerEvent: {}
+[7.564656] (-) TimerEvent: {}
+[7.665252] (-) TimerEvent: {}
+[7.765734] (-) TimerEvent: {}
+[7.866201] (-) TimerEvent: {}
+[7.966695] (-) TimerEvent: {}
+[8.067261] (-) TimerEvent: {}
+[8.167847] (-) TimerEvent: {}
+[8.268353] (-) TimerEvent: {}
+[8.368904] (-) TimerEvent: {}
+[8.469454] (-) TimerEvent: {}
+[8.569949] (-) TimerEvent: {}
+[8.670450] (-) TimerEvent: {}
+[8.770941] (-) TimerEvent: {}
+[8.871424] (-) TimerEvent: {}
+[8.971904] (-) TimerEvent: {}
+[9.072395] (-) TimerEvent: {}
+[9.172882] (-) TimerEvent: {}
+[9.273398] (-) TimerEvent: {}
+[9.373893] (-) TimerEvent: {}
+[9.474480] (-) TimerEvent: {}
+[9.575073] (-) TimerEvent: {}
+[9.675665] (-) TimerEvent: {}
+[9.776220] (-) TimerEvent: {}
+[9.876708] (-) TimerEvent: {}
+[9.977244] (-) TimerEvent: {}
+[10.077720] (-) TimerEvent: {}
+[10.178248] (-) TimerEvent: {}
+[10.278766] (-) TimerEvent: {}
+[10.379288] (-) TimerEvent: {}
+[10.479803] (-) TimerEvent: {}
+[10.580285] (-) TimerEvent: {}
+[10.680841] (-) TimerEvent: {}
+[10.781389] (-) TimerEvent: {}
+[10.881855] (-) TimerEvent: {}
+[10.982320] (-) TimerEvent: {}
+[11.082780] (-) TimerEvent: {}
+[11.183270] (-) TimerEvent: {}
+[11.283800] (-) TimerEvent: {}
+[11.384354] (-) TimerEvent: {}
+[11.484850] (-) TimerEvent: {}
+[11.585361] (-) TimerEvent: {}
+[11.685866] (-) TimerEvent: {}
+[11.786372] (-) TimerEvent: {}
+[11.886854] (-) TimerEvent: {}
+[11.987391] (-) TimerEvent: {}
+[12.087935] (-) TimerEvent: {}
+[12.188451] (-) TimerEvent: {}
+[12.288998] (-) TimerEvent: {}
+[12.389527] (-) TimerEvent: {}
+[12.490057] (-) TimerEvent: {}
+[12.590534] (-) TimerEvent: {}
+[12.691018] (-) TimerEvent: {}
+[12.791498] (-) TimerEvent: {}
+[12.892010] (-) TimerEvent: {}
+[12.992531] (-) TimerEvent: {}
+[13.093115] (-) TimerEvent: {}
+[13.193611] (-) TimerEvent: {}
+[13.294102] (-) TimerEvent: {}
+[13.394591] (-) TimerEvent: {}
+[13.495118] (-) TimerEvent: {}
+[13.595630] (-) TimerEvent: {}
+[13.696152] (-) TimerEvent: {}
+[13.796656] (-) TimerEvent: {}
+[13.897144] (-) TimerEvent: {}
+[13.997606] (-) TimerEvent: {}
+[14.098113] (-) TimerEvent: {}
+[14.198603] (-) TimerEvent: {}
+[14.299148] (-) TimerEvent: {}
+[14.399704] (-) TimerEvent: {}
+[14.500344] (-) TimerEvent: {}
+[14.600892] (-) TimerEvent: {}
+[14.701458] (-) TimerEvent: {}
+[14.801937] (-) TimerEvent: {}
+[14.902400] (-) TimerEvent: {}
+[15.002883] (-) TimerEvent: {}
+[15.103391] (-) TimerEvent: {}
+[15.203878] (-) TimerEvent: {}
+[15.304386] (-) TimerEvent: {}
+[15.404993] (-) TimerEvent: {}
+[15.505457] (-) TimerEvent: {}
+[15.605924] (-) TimerEvent: {}
+[15.706399] (-) TimerEvent: {}
+[15.807007] (-) TimerEvent: {}
+[15.907606] (-) TimerEvent: {}
+[16.008078] (-) TimerEvent: {}
+[16.108591] (-) TimerEvent: {}
+[16.209262] (-) TimerEvent: {}
+[16.309768] (-) TimerEvent: {}
+[16.410209] (-) TimerEvent: {}
+[16.510697] (-) TimerEvent: {}
+[16.611247] (-) TimerEvent: {}
+[16.711715] (-) TimerEvent: {}
+[16.812178] (-) TimerEvent: {}
+[16.912639] (-) TimerEvent: {}
+[17.013208] (-) TimerEvent: {}
+[17.113700] (-) TimerEvent: {}
+[17.214190] (-) TimerEvent: {}
+[17.314766] (-) TimerEvent: {}
+[17.415268] (-) TimerEvent: {}
+[17.515784] (-) TimerEvent: {}
+[17.616267] (-) TimerEvent: {}
+[17.716798] (-) TimerEvent: {}
+[17.817457] (-) TimerEvent: {}
+[17.917972] (-) TimerEvent: {}
+[18.018505] (-) TimerEvent: {}
+[18.119020] (-) TimerEvent: {}
+[18.219495] (-) TimerEvent: {}
+[18.319988] (-) TimerEvent: {}
+[18.420489] (-) TimerEvent: {}
+[18.520989] (-) TimerEvent: {}
+[18.621472] (-) TimerEvent: {}
+[18.667578] (diffdrive_arduino) StdoutLine: {'line': b'[100%] Linking CXX shared library libdiffdrive_arduino.so\n'}
+[18.721731] (-) TimerEvent: {}
+[18.822251] (-) TimerEvent: {}
+[18.922870] (-) TimerEvent: {}
+[19.023685] (-) TimerEvent: {}
+[19.124303] (-) TimerEvent: {}
+[19.224870] (-) TimerEvent: {}
+[19.325618] (-) TimerEvent: {}
+[19.426224] (-) TimerEvent: {}
+[19.526794] (-) TimerEvent: {}
+[19.627442] (-) TimerEvent: {}
+[19.728010] (-) TimerEvent: {}
+[19.828514] (-) TimerEvent: {}
+[19.921360] (diffdrive_arduino) StdoutLine: {'line': b'[100%] Built target diffdrive_arduino\n'}
+[19.928740] (-) TimerEvent: {}
+[19.962073] (diffdrive_arduino) CommandEnded: {'returncode': 0}
+[19.969284] (diffdrive_arduino) JobProgress: {'identifier': 'diffdrive_arduino', 'progress': 'install'}
+[19.971000] (diffdrive_arduino) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/livinglabsrpi/robot_ws/build/diffdrive_arduino'], 'cwd': '/home/livinglabsrpi/robot_ws/build/diffdrive_arduino', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('VSCODE_CWD', '/home/livinglabsrpi'), ('VSCODE_ESM_ENTRYPOINT', 'vs/workbench/api/node/extensionHostProcess'), ('CODEX_CI', '1'), ('LANGUAGE', 'en_IN:en'), ('USER', 'livinglabsrpi'), ('SSH_CLIENT', '10.115.213.18 55424 22'), ('CODEX_INTERNAL_ORIGINATOR_OVERRIDE', 'codex_vscode'), ('VSCODE_NLS_CONFIG', '{"userLocale":"en","osLocale":"en","resolvedLanguage":"en","defaultMessagesFile":"/home/livinglabsrpi/.vscode-server/cli/servers/Stable-8b640eef5a6c6089c029249d48efa5c99adf7d51/server/out/nls.messages.json","locale":"en","availableLanguages":{}}'), ('VSCODE_HANDLES_UNCAUGHT_ERRORS', 'true'), ('XDG_SESSION_TYPE', 'tty'), ('DEBUG', 'release'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('BROWSER', '/home/livinglabsrpi/.vscode-server/cli/servers/Stable-8b640eef5a6c6089c029249d48efa5c99adf7d51/server/bin/helpers/browser.sh'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/livinglabsrpi'), ('VSCODE_RECONNECTION_GRACE_TIME', '10800000'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-a59451df-b4e1-44bc-8be0-c318bcb85c54.sock'), ('ROS_PYTHON_VERSION', '3'), ('PAGER', 'cat'), ('LC_CTYPE', 'C.UTF-8'), ('NO_COLOR', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', ''), ('VSCODE_L10N_BUNDLE_LOCATION', ''), ('APPLICATION_INSIGHTS_NO_STATSBEAT', 'true'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'livinglabsrpi'), ('VSCODE_HANDLES_SIGPIPE', 'true'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('RUST_LOG', 'warn'), ('TERM', 'dumb'), ('XDG_SESSION_ID', '4'), ('VSCODE_CLI_REQUIRE_TOKEN', '17ac8986-d9f7-4d41-969c-32f5f0808988'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/livinglabsrpi/.codex/tmp/arg0/codex-arg0ni6rpF:/home/livinglabsrpi/.vscode-server/cli/servers/Stable-8b640eef5a6c6089c029249d48efa5c99adf7d51/server/bin/remote-cli:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/livinglabsrpi/.vscode-server/extensions/openai.chatgpt-26.519.32039-linux-arm64/bin/linux-aarch64'), ('VSCODE_AGENT_FOLDER', '/home/livinglabsrpi/.vscode-server'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('CODEX_SANDBOX_NETWORK_DISABLED', '1'), ('LANG', 'en_IN'), ('GH_PAGER', 'cat'), ('LS_COLORS', ''), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('ELECTRON_RUN_AS_NODE', '1'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CODEX_THREAD_ID', '019e726d-b867-7b70-823e-dbd3a6f6c373'), ('GIT_PAGER', 'cat'), ('PWD', '/home/livinglabsrpi/robot_ws/build/diffdrive_arduino'), ('LC_ALL', 'C.UTF-8'), ('SSH_CONNECTION', '10.115.213.18 55424 10.115.213.44 22'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[19.994983] (diffdrive_arduino) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[19.996875] (diffdrive_arduino) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[19.998319] (diffdrive_arduino) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino//diffdrive_arduino.xml\n'}
+[20.001059] (diffdrive_arduino) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/diffdrive_arduino/include/diffdrive_arduino/diffdrive_arduino/arduino_comms.hpp\n'}
+[20.002548] (diffdrive_arduino) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/diffdrive_arduino/include/diffdrive_arduino/diffdrive_arduino/diffbot_system.hpp\n'}
+[20.003722] (diffdrive_arduino) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/diffdrive_arduino/include/diffdrive_arduino/diffdrive_arduino/visibility_control.h\n'}
+[20.004979] (diffdrive_arduino) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/diffdrive_arduino/include/diffdrive_arduino/diffdrive_arduino/wheel.hpp\n'}
+[20.006317] (diffdrive_arduino) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/launch/view_robot.launch.py\n'}
+[20.008172] (diffdrive_arduino) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/ros2_control/diffbot.ros2_control.xacro\n'}
+[20.010455] (diffdrive_arduino) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/urdf/diffbot.materials.xacro\n'}
+[20.011993] (diffdrive_arduino) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/urdf/diffbot.urdf.xacro\n'}
+[20.017775] (diffdrive_arduino) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/urdf/diffbot_description.urdf.xacro\n'}
+[20.018458] (diffdrive_arduino) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/rviz/diffbot.rviz\n'}
+[20.018967] (diffdrive_arduino) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/rviz/diffbot_view.rviz\n'}
+[20.019557] (diffdrive_arduino) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/launch/diffbot.launch.py\n'}
+[20.020067] (diffdrive_arduino) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/config/diffbot_controllers.yaml\n'}
+[20.021485] (diffdrive_arduino) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/environment/library_path.sh\n'}
+[20.022213] (diffdrive_arduino) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/environment/library_path.dsv\n'}
+[20.023405] (diffdrive_arduino) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/diffdrive_arduino/share/ament_index/resource_index/package_run_dependencies/diffdrive_arduino\n'}
+[20.024687] (diffdrive_arduino) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/diffdrive_arduino/share/ament_index/resource_index/parent_prefix_path/diffdrive_arduino\n'}
+[20.025894] (diffdrive_arduino) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/environment/ament_prefix_path.sh\n'}
+[20.027179] (diffdrive_arduino) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/environment/ament_prefix_path.dsv\n'}
+[20.028235] (diffdrive_arduino) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/environment/path.sh\n'}
+[20.028825] (-) TimerEvent: {}
+[20.029519] (diffdrive_arduino) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/environment/path.dsv\n'}
+[20.030951] (diffdrive_arduino) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/local_setup.bash\n'}
+[20.032171] (diffdrive_arduino) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/local_setup.sh\n'}
+[20.033558] (diffdrive_arduino) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/local_setup.zsh\n'}
+[20.037040] (diffdrive_arduino) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/local_setup.dsv\n'}
+[20.037842] (diffdrive_arduino) StdoutLine: {'line': b'-- Symlinking: /home/livinglabsrpi/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/package.dsv\n'}
+[20.070672] (diffdrive_arduino) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/diffdrive_arduino/share/ament_index/resource_index/packages/diffdrive_arduino\n'}
+[20.072142] (diffdrive_arduino) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/diffdrive_arduino/share/ament_index/resource_index/hardware_interface__pluginlib__plugin/diffdrive_arduino\n'}
+[20.075595] (diffdrive_arduino) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[20.076763] (diffdrive_arduino) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[20.077852] (diffdrive_arduino) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/cmake/diffdrive_arduinoConfig.cmake\n'}
+[20.079417] (diffdrive_arduino) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/cmake/diffdrive_arduinoConfig-version.cmake\n'}
+[20.080263] (diffdrive_arduino) StdoutLine: {'line': b'-- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/package.xml\n'}
+[20.083768] (diffdrive_arduino) StdoutLine: {'line': b'-- Installing: /home/livinglabsrpi/robot_ws/install/diffdrive_arduino/lib/libdiffdrive_arduino.so\n'}
+[20.091479] (diffdrive_arduino) StdoutLine: {'line': b'-- Set runtime path of "/home/livinglabsrpi/robot_ws/install/diffdrive_arduino/lib/libdiffdrive_arduino.so" to ""\n'}
+[20.093180] (diffdrive_arduino) StdoutLine: {'line': b'-- Up-to-date: /home/livinglabsrpi/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/cmake/export_diffdrive_arduinoExport.cmake\n'}
+[20.094358] (diffdrive_arduino) StdoutLine: {'line': b'-- Up-to-date: /home/livinglabsrpi/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/cmake/export_diffdrive_arduinoExport-noconfig.cmake\n'}
+[20.099116] (diffdrive_arduino) CommandEnded: {'returncode': 0}
+[20.129038] (-) TimerEvent: {}
+[20.201019] (diffdrive_arduino) JobEnded: {'identifier': 'diffdrive_arduino', 'rc': 0}
+[20.205722] (-) EventReactorShutdown: {}
