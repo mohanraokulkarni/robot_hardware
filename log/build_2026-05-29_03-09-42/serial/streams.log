@@ -1,0 +1,34 @@
+[0.218s] Invoking command in '/home/livinglabsrpi/robot_ws/build/serial': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/livinglabsrpi/robot_ws/build/serial -- -j4 -l4
+[0.693s] [ 28%] Built target serial
+[0.722s] [ 42%] Built target gtest_main
+[0.850s] [ 57%] Built target gtest
+[0.945s] [ 71%] Built target serial_example
+[1.244s] [ 85%] Built target serial-test
+[1.260s] [100%] Built target serial-test-timer
+[1.498s] Invoked command in '/home/livinglabsrpi/robot_ws/build/serial' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/livinglabsrpi/robot_ws/build/serial -- -j4 -l4
+[1.500s] Invoking command in '/home/livinglabsrpi/robot_ws/build/serial': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/livinglabsrpi/robot_ws/build/serial
+[1.743s] -- Install configuration: ""
+[1.744s] -- Execute custom install script
+[1.744s] -- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/serial/lib/libserial.a
+[1.745s] -- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/serial/include/serial/serial.h
+[1.746s] -- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/serial/include/serial/v8stdint.h
+[1.747s] -- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/serial/share/serial/environment/library_path.sh
+[1.749s] -- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/serial/share/serial/environment/library_path.dsv
+[1.755s] -- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/serial/share/ament_index/resource_index/package_run_dependencies/serial
+[1.756s] -- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/serial/share/ament_index/resource_index/parent_prefix_path/serial
+[1.756s] -- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/serial/share/serial/environment/ament_prefix_path.sh
+[1.757s] -- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/serial/share/serial/environment/ament_prefix_path.dsv
+[1.758s] -- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/serial/share/serial/environment/path.sh
+[1.758s] -- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/serial/share/serial/environment/path.dsv
+[1.761s] -- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/serial/share/serial/local_setup.bash
+[1.765s] -- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/serial/share/serial/local_setup.sh
+[1.767s] -- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/serial/share/serial/local_setup.zsh
+[1.772s] -- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/serial/share/serial/local_setup.dsv
+[1.778s] -- Symlinking: /home/livinglabsrpi/robot_ws/install/serial/share/serial/package.dsv
+[1.783s] -- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/serial/share/ament_index/resource_index/packages/serial
+[1.789s] -- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/serial/share/serial/cmake/ament_cmake_export_include_directories-extras.cmake
+[1.795s] -- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/serial/share/serial/cmake/ament_cmake_export_libraries-extras.cmake
+[1.808s] -- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/serial/share/serial/cmake/serialConfig.cmake
+[1.810s] -- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/serial/share/serial/cmake/serialConfig-version.cmake
+[1.812s] -- Up-to-date symlink: /home/livinglabsrpi/robot_ws/install/serial/share/serial/package.xml
+[1.814s] Invoked command in '/home/livinglabsrpi/robot_ws/build/serial' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/livinglabsrpi/robot_ws/build/serial

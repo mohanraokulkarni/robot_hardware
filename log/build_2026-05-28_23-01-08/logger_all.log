@@ -1,0 +1,277 @@
+[0.942s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--symlink-install']
+[0.943s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=4, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0xffff96a3b550>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0xffff96c34940>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0xffff96c34940>>)
+[1.874s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[1.874s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[1.875s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[1.875s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[1.875s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[1.875s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[1.875s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/livinglabsrpi/robot_ws'
+[1.876s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[1.876s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[1.877s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[1.877s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[1.877s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[1.877s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[1.877s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[1.878s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[1.878s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[1.925s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[1.926s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[1.926s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[1.926s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[1.926s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[1.927s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[1.927s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[1.928s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[1.928s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[1.929s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[1.929s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[1.929s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[1.930s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[1.930s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[1.930s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[1.930s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[1.931s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[1.931s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[1.931s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[1.931s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[1.931s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[1.931s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[1.932s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[1.932s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[1.932s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[1.932s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[1.932s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[1.932s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[1.933s] Level 1:colcon.colcon_core.package_identification:_identify(src/articubot_one) by extensions ['ignore', 'ignore_ament_install']
+[1.933s] Level 1:colcon.colcon_core.package_identification:_identify(src/articubot_one) by extension 'ignore'
+[1.933s] Level 1:colcon.colcon_core.package_identification:_identify(src/articubot_one) by extension 'ignore_ament_install'
+[1.934s] Level 1:colcon.colcon_core.package_identification:_identify(src/articubot_one) by extensions ['colcon_pkg']
+[1.934s] Level 1:colcon.colcon_core.package_identification:_identify(src/articubot_one) by extension 'colcon_pkg'
+[1.934s] Level 1:colcon.colcon_core.package_identification:_identify(src/articubot_one) by extensions ['colcon_meta']
+[1.934s] Level 1:colcon.colcon_core.package_identification:_identify(src/articubot_one) by extension 'colcon_meta'
+[1.934s] Level 1:colcon.colcon_core.package_identification:_identify(src/articubot_one) by extensions ['ros']
+[1.934s] Level 1:colcon.colcon_core.package_identification:_identify(src/articubot_one) by extension 'ros'
+[1.943s] DEBUG:colcon.colcon_core.package_identification:Package 'src/articubot_one' with type 'ros.ament_cmake' and name 'articubot_one'
+[1.943s] Level 1:colcon.colcon_core.package_identification:_identify(src/diffdrive_arduino) by extensions ['ignore', 'ignore_ament_install']
+[1.944s] Level 1:colcon.colcon_core.package_identification:_identify(src/diffdrive_arduino) by extension 'ignore'
+[1.944s] Level 1:colcon.colcon_core.package_identification:_identify(src/diffdrive_arduino) by extension 'ignore_ament_install'
+[1.944s] Level 1:colcon.colcon_core.package_identification:_identify(src/diffdrive_arduino) by extensions ['colcon_pkg']
+[1.944s] Level 1:colcon.colcon_core.package_identification:_identify(src/diffdrive_arduino) by extension 'colcon_pkg'
+[1.944s] Level 1:colcon.colcon_core.package_identification:_identify(src/diffdrive_arduino) by extensions ['colcon_meta']
+[1.945s] Level 1:colcon.colcon_core.package_identification:_identify(src/diffdrive_arduino) by extension 'colcon_meta'
+[1.945s] Level 1:colcon.colcon_core.package_identification:_identify(src/diffdrive_arduino) by extensions ['ros']
+[1.945s] Level 1:colcon.colcon_core.package_identification:_identify(src/diffdrive_arduino) by extension 'ros'
+[1.949s] DEBUG:colcon.colcon_core.package_identification:Package 'src/diffdrive_arduino' with type 'ros.ament_cmake' and name 'diffdrive_arduino'
+[1.950s] Level 1:colcon.colcon_core.package_identification:_identify(src/serial) by extensions ['ignore', 'ignore_ament_install']
+[1.950s] Level 1:colcon.colcon_core.package_identification:_identify(src/serial) by extension 'ignore'
+[1.950s] Level 1:colcon.colcon_core.package_identification:_identify(src/serial) by extension 'ignore_ament_install'
+[1.951s] Level 1:colcon.colcon_core.package_identification:_identify(src/serial) by extensions ['colcon_pkg']
+[1.951s] Level 1:colcon.colcon_core.package_identification:_identify(src/serial) by extension 'colcon_pkg'
+[1.951s] Level 1:colcon.colcon_core.package_identification:_identify(src/serial) by extensions ['colcon_meta']
+[1.951s] Level 1:colcon.colcon_core.package_identification:_identify(src/serial) by extension 'colcon_meta'
+[1.951s] Level 1:colcon.colcon_core.package_identification:_identify(src/serial) by extensions ['ros']
+[1.951s] Level 1:colcon.colcon_core.package_identification:_identify(src/serial) by extension 'ros'
+[1.954s] DEBUG:colcon.colcon_core.package_identification:Package 'src/serial' with type 'ros.ament_cmake' and name 'serial'
+[1.954s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[1.954s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[1.955s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[1.955s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[1.955s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[2.118s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[2.118s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[2.143s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 335 installed packages in /opt/ros/humble
+[2.187s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[2.398s] Level 5:colcon.colcon_core.verb:set package 'articubot_one' build argument 'cmake_args' from command line to 'None'
+[2.398s] Level 5:colcon.colcon_core.verb:set package 'articubot_one' build argument 'cmake_target' from command line to 'None'
+[2.398s] Level 5:colcon.colcon_core.verb:set package 'articubot_one' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[2.398s] Level 5:colcon.colcon_core.verb:set package 'articubot_one' build argument 'cmake_clean_cache' from command line to 'False'
+[2.398s] Level 5:colcon.colcon_core.verb:set package 'articubot_one' build argument 'cmake_clean_first' from command line to 'False'
+[2.399s] Level 5:colcon.colcon_core.verb:set package 'articubot_one' build argument 'cmake_force_configure' from command line to 'False'
+[2.399s] Level 5:colcon.colcon_core.verb:set package 'articubot_one' build argument 'ament_cmake_args' from command line to 'None'
+[2.399s] Level 5:colcon.colcon_core.verb:set package 'articubot_one' build argument 'catkin_cmake_args' from command line to 'None'
+[2.399s] Level 5:colcon.colcon_core.verb:set package 'articubot_one' build argument 'catkin_skip_building_tests' from command line to 'False'
+[2.399s] DEBUG:colcon.colcon_core.verb:Building package 'articubot_one' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/livinglabsrpi/robot_ws/build/articubot_one', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/livinglabsrpi/robot_ws/install/articubot_one', 'merge_install': False, 'path': '/home/livinglabsrpi/robot_ws/src/articubot_one', 'symlink_install': True, 'test_result_base': None}
+[2.401s] Level 5:colcon.colcon_core.verb:set package 'diffdrive_arduino' build argument 'cmake_args' from command line to 'None'
+[2.401s] Level 5:colcon.colcon_core.verb:set package 'diffdrive_arduino' build argument 'cmake_target' from command line to 'None'
+[2.401s] Level 5:colcon.colcon_core.verb:set package 'diffdrive_arduino' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[2.401s] Level 5:colcon.colcon_core.verb:set package 'diffdrive_arduino' build argument 'cmake_clean_cache' from command line to 'False'
+[2.401s] Level 5:colcon.colcon_core.verb:set package 'diffdrive_arduino' build argument 'cmake_clean_first' from command line to 'False'
+[2.401s] Level 5:colcon.colcon_core.verb:set package 'diffdrive_arduino' build argument 'cmake_force_configure' from command line to 'False'
+[2.401s] Level 5:colcon.colcon_core.verb:set package 'diffdrive_arduino' build argument 'ament_cmake_args' from command line to 'None'
+[2.401s] Level 5:colcon.colcon_core.verb:set package 'diffdrive_arduino' build argument 'catkin_cmake_args' from command line to 'None'
+[2.401s] Level 5:colcon.colcon_core.verb:set package 'diffdrive_arduino' build argument 'catkin_skip_building_tests' from command line to 'False'
+[2.402s] DEBUG:colcon.colcon_core.verb:Building package 'diffdrive_arduino' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/livinglabsrpi/robot_ws/build/diffdrive_arduino', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/livinglabsrpi/robot_ws/install/diffdrive_arduino', 'merge_install': False, 'path': '/home/livinglabsrpi/robot_ws/src/diffdrive_arduino', 'symlink_install': True, 'test_result_base': None}
+[2.403s] Level 5:colcon.colcon_core.verb:set package 'serial' build argument 'cmake_args' from command line to 'None'
+[2.403s] Level 5:colcon.colcon_core.verb:set package 'serial' build argument 'cmake_target' from command line to 'None'
+[2.403s] Level 5:colcon.colcon_core.verb:set package 'serial' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[2.403s] Level 5:colcon.colcon_core.verb:set package 'serial' build argument 'cmake_clean_cache' from command line to 'False'
+[2.403s] Level 5:colcon.colcon_core.verb:set package 'serial' build argument 'cmake_clean_first' from command line to 'False'
+[2.404s] Level 5:colcon.colcon_core.verb:set package 'serial' build argument 'cmake_force_configure' from command line to 'False'
+[2.404s] Level 5:colcon.colcon_core.verb:set package 'serial' build argument 'ament_cmake_args' from command line to 'None'
+[2.404s] Level 5:colcon.colcon_core.verb:set package 'serial' build argument 'catkin_cmake_args' from command line to 'None'
+[2.404s] Level 5:colcon.colcon_core.verb:set package 'serial' build argument 'catkin_skip_building_tests' from command line to 'False'
+[2.404s] DEBUG:colcon.colcon_core.verb:Building package 'serial' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/livinglabsrpi/robot_ws/build/serial', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/livinglabsrpi/robot_ws/install/serial', 'merge_install': False, 'path': '/home/livinglabsrpi/robot_ws/src/serial', 'symlink_install': True, 'test_result_base': None}
+[2.404s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[2.408s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[2.409s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/livinglabsrpi/robot_ws/src/articubot_one' with build type 'ament_cmake'
+[2.410s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/livinglabsrpi/robot_ws/src/articubot_one'
+[2.435s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[2.436s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.436s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.461s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/livinglabsrpi/robot_ws/src/diffdrive_arduino' with build type 'ament_cmake'
+[2.462s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/livinglabsrpi/robot_ws/src/diffdrive_arduino'
+[2.463s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.464s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.484s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/livinglabsrpi/robot_ws/src/serial' with build type 'ament_cmake'
+[2.485s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/livinglabsrpi/robot_ws/src/serial'
+[2.486s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.487s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.517s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/livinglabsrpi/robot_ws/build/articubot_one': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/livinglabsrpi/robot_ws/src/articubot_one -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/livinglabsrpi/robot_ws/install/articubot_one
+[2.546s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/livinglabsrpi/robot_ws/build/diffdrive_arduino': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/livinglabsrpi/robot_ws/src/diffdrive_arduino -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/livinglabsrpi/robot_ws/install/diffdrive_arduino
+[2.572s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/livinglabsrpi/robot_ws/build/serial': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/livinglabsrpi/robot_ws/src/serial -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/livinglabsrpi/robot_ws/install/serial
+[7.895s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/livinglabsrpi/robot_ws/build/articubot_one' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/livinglabsrpi/robot_ws/src/articubot_one -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/livinglabsrpi/robot_ws/install/articubot_one
+[7.898s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/livinglabsrpi/robot_ws/build/articubot_one': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/livinglabsrpi/robot_ws/build/articubot_one -- -j4 -l4
+[8.089s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/livinglabsrpi/robot_ws/build/articubot_one' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/livinglabsrpi/robot_ws/build/articubot_one -- -j4 -l4
+[8.144s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/livinglabsrpi/robot_ws/build/articubot_one': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/livinglabsrpi/robot_ws/build/articubot_one
+[8.570s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/livinglabsrpi/robot_ws/build/serial' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/livinglabsrpi/robot_ws/src/serial -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/livinglabsrpi/robot_ws/install/serial
+[8.573s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/livinglabsrpi/robot_ws/build/serial': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/livinglabsrpi/robot_ws/build/serial -- -j4 -l4
+[10.625s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(articubot_one)
+[10.627s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/livinglabsrpi/robot_ws/build/articubot_one' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/livinglabsrpi/robot_ws/build/articubot_one
+[19.968s] Level 1:colcon.colcon_core.environment:checking '/home/livinglabsrpi/robot_ws/install/articubot_one' for CMake module files
+[19.972s] Level 1:colcon.colcon_core.environment:checking '/home/livinglabsrpi/robot_ws/install/articubot_one' for CMake config files
+[19.980s] Level 1:colcon.colcon_core.shell:create_environment_hook('articubot_one', 'cmake_prefix_path')
+[19.981s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/hook/cmake_prefix_path.ps1'
+[19.992s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/hook/cmake_prefix_path.dsv'
+[20.005s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/hook/cmake_prefix_path.sh'
+[20.015s] Level 1:colcon.colcon_core.environment:checking '/home/livinglabsrpi/robot_ws/install/articubot_one/bin'
+[20.015s] Level 1:colcon.colcon_core.environment:checking '/home/livinglabsrpi/robot_ws/install/articubot_one/lib/pkgconfig/articubot_one.pc'
+[20.017s] Level 1:colcon.colcon_core.environment:checking '/home/livinglabsrpi/robot_ws/install/articubot_one/lib/python3.10/site-packages'
+[20.019s] Level 1:colcon.colcon_core.environment:checking '/home/livinglabsrpi/robot_ws/install/articubot_one/bin'
+[20.029s] INFO:colcon.colcon_core.shell:Creating package script '/home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/package.ps1'
+[20.044s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/package.dsv'
+[20.062s] INFO:colcon.colcon_core.shell:Creating package script '/home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/package.sh'
+[20.067s] INFO:colcon.colcon_core.shell:Creating package script '/home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/package.bash'
+[20.089s] INFO:colcon.colcon_core.shell:Creating package script '/home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/package.zsh'
+[20.099s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/livinglabsrpi/robot_ws/install/articubot_one/share/colcon-core/packages/articubot_one)
+[20.110s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(articubot_one)
+[20.112s] Level 1:colcon.colcon_core.environment:checking '/home/livinglabsrpi/robot_ws/install/articubot_one' for CMake module files
+[20.116s] Level 1:colcon.colcon_core.environment:checking '/home/livinglabsrpi/robot_ws/install/articubot_one' for CMake config files
+[20.121s] Level 1:colcon.colcon_core.shell:create_environment_hook('articubot_one', 'cmake_prefix_path')
+[20.123s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/hook/cmake_prefix_path.ps1'
+[20.128s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/hook/cmake_prefix_path.dsv'
+[20.132s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/hook/cmake_prefix_path.sh'
+[20.136s] Level 1:colcon.colcon_core.environment:checking '/home/livinglabsrpi/robot_ws/install/articubot_one/bin'
+[20.137s] Level 1:colcon.colcon_core.environment:checking '/home/livinglabsrpi/robot_ws/install/articubot_one/lib/pkgconfig/articubot_one.pc'
+[20.138s] Level 1:colcon.colcon_core.environment:checking '/home/livinglabsrpi/robot_ws/install/articubot_one/lib/python3.10/site-packages'
+[20.141s] Level 1:colcon.colcon_core.environment:checking '/home/livinglabsrpi/robot_ws/install/articubot_one/bin'
+[20.143s] INFO:colcon.colcon_core.shell:Creating package script '/home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/package.ps1'
+[20.148s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/package.dsv'
+[20.153s] INFO:colcon.colcon_core.shell:Creating package script '/home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/package.sh'
+[20.157s] INFO:colcon.colcon_core.shell:Creating package script '/home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/package.bash'
+[20.161s] INFO:colcon.colcon_core.shell:Creating package script '/home/livinglabsrpi/robot_ws/install/articubot_one/share/articubot_one/package.zsh'
+[20.166s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/livinglabsrpi/robot_ws/install/articubot_one/share/colcon-core/packages/articubot_one)
+[25.442s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/livinglabsrpi/robot_ws/build/diffdrive_arduino' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/livinglabsrpi/robot_ws/src/diffdrive_arduino -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/livinglabsrpi/robot_ws/install/diffdrive_arduino
+[25.461s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/livinglabsrpi/robot_ws/build/diffdrive_arduino': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/livinglabsrpi/robot_ws/build/diffdrive_arduino -- -j4 -l4
+[49.082s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/livinglabsrpi/robot_ws/build/serial' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/livinglabsrpi/robot_ws/build/serial -- -j4 -l4
+[49.093s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/livinglabsrpi/robot_ws/build/serial': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/livinglabsrpi/robot_ws/build/serial
+[49.238s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/livinglabsrpi/robot_ws/build/diffdrive_arduino' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/livinglabsrpi/robot_ws/build/diffdrive_arduino -- -j4 -l4
+[49.248s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/livinglabsrpi/robot_ws/build/diffdrive_arduino': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/livinglabsrpi/robot_ws/build/diffdrive_arduino
+[49.932s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(serial)
+[49.934s] Level 1:colcon.colcon_core.environment:checking '/home/livinglabsrpi/robot_ws/install/serial' for CMake module files
+[49.938s] Level 1:colcon.colcon_core.environment:checking '/home/livinglabsrpi/robot_ws/install/serial' for CMake config files
+[49.941s] Level 1:colcon.colcon_core.shell:create_environment_hook('serial', 'cmake_prefix_path')
+[49.942s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/livinglabsrpi/robot_ws/install/serial/share/serial/hook/cmake_prefix_path.ps1'
+[49.944s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/livinglabsrpi/robot_ws/build/serial' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/livinglabsrpi/robot_ws/build/serial
+[49.945s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/livinglabsrpi/robot_ws/install/serial/share/serial/hook/cmake_prefix_path.dsv'
+[49.947s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/livinglabsrpi/robot_ws/install/serial/share/serial/hook/cmake_prefix_path.sh'
+[49.950s] Level 1:colcon.colcon_core.environment:checking '/home/livinglabsrpi/robot_ws/install/serial/lib'
+[49.952s] Level 1:colcon.colcon_core.environment:checking '/home/livinglabsrpi/robot_ws/install/serial/bin'
+[49.952s] Level 1:colcon.colcon_core.environment:checking '/home/livinglabsrpi/robot_ws/install/serial/lib/pkgconfig/serial.pc'
+[49.954s] Level 1:colcon.colcon_core.environment:checking '/home/livinglabsrpi/robot_ws/install/serial/lib/python3.10/site-packages'
+[49.955s] Level 1:colcon.colcon_core.environment:checking '/home/livinglabsrpi/robot_ws/install/serial/bin'
+[49.957s] INFO:colcon.colcon_core.shell:Creating package script '/home/livinglabsrpi/robot_ws/install/serial/share/serial/package.ps1'
+[49.960s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/livinglabsrpi/robot_ws/install/serial/share/serial/package.dsv'
+[49.963s] INFO:colcon.colcon_core.shell:Creating package script '/home/livinglabsrpi/robot_ws/install/serial/share/serial/package.sh'
+[49.965s] INFO:colcon.colcon_core.shell:Creating package script '/home/livinglabsrpi/robot_ws/install/serial/share/serial/package.bash'
+[49.968s] INFO:colcon.colcon_core.shell:Creating package script '/home/livinglabsrpi/robot_ws/install/serial/share/serial/package.zsh'
+[49.970s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/livinglabsrpi/robot_ws/install/serial/share/colcon-core/packages/serial)
+[49.973s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(serial)
+[49.974s] Level 1:colcon.colcon_core.environment:checking '/home/livinglabsrpi/robot_ws/install/serial' for CMake module files
+[49.977s] Level 1:colcon.colcon_core.environment:checking '/home/livinglabsrpi/robot_ws/install/serial' for CMake config files
+[49.980s] Level 1:colcon.colcon_core.shell:create_environment_hook('serial', 'cmake_prefix_path')
+[49.981s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/livinglabsrpi/robot_ws/install/serial/share/serial/hook/cmake_prefix_path.ps1'
+[49.984s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/livinglabsrpi/robot_ws/install/serial/share/serial/hook/cmake_prefix_path.dsv'
+[49.986s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/livinglabsrpi/robot_ws/install/serial/share/serial/hook/cmake_prefix_path.sh'
+[49.990s] Level 1:colcon.colcon_core.environment:checking '/home/livinglabsrpi/robot_ws/install/serial/lib'
+[49.991s] Level 1:colcon.colcon_core.environment:checking '/home/livinglabsrpi/robot_ws/install/serial/bin'
+[49.991s] Level 1:colcon.colcon_core.environment:checking '/home/livinglabsrpi/robot_ws/install/serial/lib/pkgconfig/serial.pc'
+[49.992s] Level 1:colcon.colcon_core.environment:checking '/home/livinglabsrpi/robot_ws/install/serial/lib/python3.10/site-packages'
+[49.994s] Level 1:colcon.colcon_core.environment:checking '/home/livinglabsrpi/robot_ws/install/serial/bin'
+[49.995s] INFO:colcon.colcon_core.shell:Creating package script '/home/livinglabsrpi/robot_ws/install/serial/share/serial/package.ps1'
+[49.999s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/livinglabsrpi/robot_ws/install/serial/share/serial/package.dsv'
+[50.003s] INFO:colcon.colcon_core.shell:Creating package script '/home/livinglabsrpi/robot_ws/install/serial/share/serial/package.sh'
+[50.006s] INFO:colcon.colcon_core.shell:Creating package script '/home/livinglabsrpi/robot_ws/install/serial/share/serial/package.bash'
+[50.008s] INFO:colcon.colcon_core.shell:Creating package script '/home/livinglabsrpi/robot_ws/install/serial/share/serial/package.zsh'
+[50.011s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/livinglabsrpi/robot_ws/install/serial/share/colcon-core/packages/serial)
+[50.480s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(diffdrive_arduino)
+[50.481s] Level 1:colcon.colcon_core.environment:checking '/home/livinglabsrpi/robot_ws/install/diffdrive_arduino' for CMake module files
+[50.483s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/livinglabsrpi/robot_ws/build/diffdrive_arduino' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/livinglabsrpi/robot_ws/build/diffdrive_arduino
+[50.486s] Level 1:colcon.colcon_core.environment:checking '/home/livinglabsrpi/robot_ws/install/diffdrive_arduino' for CMake config files
+[50.492s] Level 1:colcon.colcon_core.shell:create_environment_hook('diffdrive_arduino', 'cmake_prefix_path')
+[50.493s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/livinglabsrpi/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/hook/cmake_prefix_path.ps1'
+[50.495s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/livinglabsrpi/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/hook/cmake_prefix_path.dsv'
+[50.497s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/livinglabsrpi/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/hook/cmake_prefix_path.sh'
+[50.500s] Level 1:colcon.colcon_core.environment:checking '/home/livinglabsrpi/robot_ws/install/diffdrive_arduino/lib'
+[50.500s] Level 1:colcon.colcon_core.shell:create_environment_hook('diffdrive_arduino', 'ld_library_path_lib')
+[50.501s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/livinglabsrpi/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/hook/ld_library_path_lib.ps1'
+[50.503s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/livinglabsrpi/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/hook/ld_library_path_lib.dsv'
+[50.505s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/livinglabsrpi/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/hook/ld_library_path_lib.sh'
+[50.506s] Level 1:colcon.colcon_core.environment:checking '/home/livinglabsrpi/robot_ws/install/diffdrive_arduino/bin'
+[50.507s] Level 1:colcon.colcon_core.environment:checking '/home/livinglabsrpi/robot_ws/install/diffdrive_arduino/lib/pkgconfig/diffdrive_arduino.pc'
+[50.508s] Level 1:colcon.colcon_core.environment:checking '/home/livinglabsrpi/robot_ws/install/diffdrive_arduino/lib/python3.10/site-packages'
+[50.509s] Level 1:colcon.colcon_core.environment:checking '/home/livinglabsrpi/robot_ws/install/diffdrive_arduino/bin'
+[50.511s] INFO:colcon.colcon_core.shell:Creating package script '/home/livinglabsrpi/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/package.ps1'
+[50.514s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/livinglabsrpi/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/package.dsv'
+[50.516s] INFO:colcon.colcon_core.shell:Creating package script '/home/livinglabsrpi/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/package.sh'
+[50.517s] INFO:colcon.colcon_core.shell:Creating package script '/home/livinglabsrpi/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/package.bash'
+[50.519s] INFO:colcon.colcon_core.shell:Creating package script '/home/livinglabsrpi/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/package.zsh'
+[50.521s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/livinglabsrpi/robot_ws/install/diffdrive_arduino/share/colcon-core/packages/diffdrive_arduino)
+[50.523s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(diffdrive_arduino)
+[50.524s] Level 1:colcon.colcon_core.environment:checking '/home/livinglabsrpi/robot_ws/install/diffdrive_arduino' for CMake module files
+[50.527s] Level 1:colcon.colcon_core.environment:checking '/home/livinglabsrpi/robot_ws/install/diffdrive_arduino' for CMake config files
+[50.532s] Level 1:colcon.colcon_core.shell:create_environment_hook('diffdrive_arduino', 'cmake_prefix_path')
+[50.533s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/livinglabsrpi/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/hook/cmake_prefix_path.ps1'
+[50.535s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/livinglabsrpi/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/hook/cmake_prefix_path.dsv'
+[50.537s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/livinglabsrpi/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/hook/cmake_prefix_path.sh'
+[50.540s] Level 1:colcon.colcon_core.environment:checking '/home/livinglabsrpi/robot_ws/install/diffdrive_arduino/lib'
+[50.540s] Level 1:colcon.colcon_core.shell:create_environment_hook('diffdrive_arduino', 'ld_library_path_lib')
+[50.541s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/livinglabsrpi/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/hook/ld_library_path_lib.ps1'
+[50.543s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/livinglabsrpi/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/hook/ld_library_path_lib.dsv'
+[50.545s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/livinglabsrpi/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/hook/ld_library_path_lib.sh'
+[50.547s] Level 1:colcon.colcon_core.environment:checking '/home/livinglabsrpi/robot_ws/install/diffdrive_arduino/bin'
+[50.547s] Level 1:colcon.colcon_core.environment:checking '/home/livinglabsrpi/robot_ws/install/diffdrive_arduino/lib/pkgconfig/diffdrive_arduino.pc'
+[50.548s] Level 1:colcon.colcon_core.environment:checking '/home/livinglabsrpi/robot_ws/install/diffdrive_arduino/lib/python3.10/site-packages'
+[50.550s] Level 1:colcon.colcon_core.environment:checking '/home/livinglabsrpi/robot_ws/install/diffdrive_arduino/bin'
+[50.551s] INFO:colcon.colcon_core.shell:Creating package script '/home/livinglabsrpi/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/package.ps1'
+[50.554s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/livinglabsrpi/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/package.dsv'
+[50.557s] INFO:colcon.colcon_core.shell:Creating package script '/home/livinglabsrpi/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/package.sh'
+[50.559s] INFO:colcon.colcon_core.shell:Creating package script '/home/livinglabsrpi/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/package.bash'
+[50.561s] INFO:colcon.colcon_core.shell:Creating package script '/home/livinglabsrpi/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/package.zsh'
+[50.563s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/livinglabsrpi/robot_ws/install/diffdrive_arduino/share/colcon-core/packages/diffdrive_arduino)
+[50.565s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[50.566s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[50.567s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[50.567s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[50.569s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[50.570s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/livinglabsrpi/robot_ws/install/local_setup.ps1'
+[50.576s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/livinglabsrpi/robot_ws/install/_local_setup_util_ps1.py'
+[50.585s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/livinglabsrpi/robot_ws/install/setup.ps1'
+[50.593s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/livinglabsrpi/robot_ws/install/local_setup.sh'
+[50.596s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/livinglabsrpi/robot_ws/install/_local_setup_util_sh.py'
+[50.599s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/livinglabsrpi/robot_ws/install/setup.sh'
+[50.605s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/livinglabsrpi/robot_ws/install/local_setup.bash'
+[50.609s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/livinglabsrpi/robot_ws/install/setup.bash'
+[50.614s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/livinglabsrpi/robot_ws/install/local_setup.zsh'
+[50.618s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/livinglabsrpi/robot_ws/install/setup.zsh'

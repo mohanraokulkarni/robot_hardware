@@ -1,0 +1,81 @@
+[0.086s] Invoking command in '/home/livinglabsrpi/robot_ws/build/serial': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/livinglabsrpi/robot_ws/src/serial -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/livinglabsrpi/robot_ws/install/serial
+[1.373s] -- The C compiler identification is GNU 11.4.0
+[1.695s] -- The CXX compiler identification is GNU 11.4.0
+[1.734s] -- Detecting C compiler ABI info
+[2.139s] -- Detecting C compiler ABI info - done
+[2.166s] -- Check for working C compiler: /usr/bin/cc - skipped
+[2.167s] -- Detecting C compile features
+[2.168s] -- Detecting C compile features - done
+[2.187s] -- Detecting CXX compiler ABI info
+[2.677s] -- Detecting CXX compiler ABI info - done
+[2.706s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[2.710s] -- Detecting CXX compile features
+[2.715s] -- Detecting CXX compile features - done
+[2.747s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[3.762s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[4.105s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[4.455s] -- Found ament_cmake_gtest: 1.3.14 (/opt/ros/humble/share/ament_cmake_gtest/cmake)
+[4.589s] -- Found Boost: /usr/lib/aarch64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0")  
+[4.642s] -- Found gtest sources under '/opt/ros/humble/src/gtest_vendor': C++ tests using 'Google Test' will be built
+[4.662s] -- Looking for pthread.h
+[5.090s] -- Looking for pthread.h - found
+[5.094s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[5.478s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[5.482s] -- Found Threads: TRUE  
+[5.938s] -- Configuring done
+[6.027s] -- Generating done
+[6.052s] -- Build files have been written to: /home/livinglabsrpi/robot_ws/build/serial
+[6.084s] Invoked command in '/home/livinglabsrpi/robot_ws/build/serial' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/livinglabsrpi/robot_ws/src/serial -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/livinglabsrpi/robot_ws/install/serial
+[6.087s] Invoking command in '/home/livinglabsrpi/robot_ws/build/serial': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/livinglabsrpi/robot_ws/build/serial -- -j4 -l4
+[6.424s] [  7%] [32mBuilding CXX object CMakeFiles/serial.dir/src/impl/unix.cc.o[0m
+[6.427s] [ 14%] [32mBuilding CXX object gtest/CMakeFiles/gtest.dir/src/gtest-all.cc.o[0m
+[6.435s] [ 21%] [32mBuilding CXX object CMakeFiles/serial.dir/src/serial.cc.o[0m
+[6.461s] [ 28%] [32mBuilding CXX object gtest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o[0m
+[18.151s] [ 35%] [32mBuilding CXX object CMakeFiles/serial.dir/src/impl/list_ports/list_ports_linux.cc.o[0m
+[22.209s] [ 42%] [32m[1mLinking CXX static library libserial.a[0m
+[22.704s] [ 42%] Built target serial
+[22.960s] [ 50%] [32mBuilding CXX object CMakeFiles/serial_example.dir/examples/serial_example.cc.o[0m
+[23.907s] [ 57%] [32m[1mLinking CXX static library libgtest_main.a[0m
+[24.164s] [ 57%] Built target gtest_main
+[25.513s] [ 64%] [32m[1mLinking CXX executable serial_example[0m
+[25.911s] [ 64%] Built target serial_example
+[36.525s] [ 71%] [32m[1mLinking CXX static library libgtest.a[0m
+[36.961s] [ 71%] Built target gtest
+[37.059s] [ 78%] [32mBuilding CXX object tests/CMakeFiles/serial-test.dir/unix_serial_tests.cc.o[0m
+[37.061s] [ 85%] [32mBuilding CXX object tests/CMakeFiles/serial-test-timer.dir/unit/unix_timer_tests.cc.o[0m
+[44.606s] In file included from [01m[K/usr/include/boost/bind.hpp:30[m[K,
+[44.607s]                  from [01m[K/home/livinglabsrpi/robot_ws/src/serial/tests/unix_serial_tests.cc:23[m[K:
+[44.608s] [01m[K/usr/include/boost/bind.hpp:36:1:[m[K [01;36m[Knote: [m[K‘[01m[K#pragma message: The practice of declaring the Bind placeholders (_1, _2, ...) in the global namespace is deprecated. Please use <boost/bind/bind.hpp> + using namespace boost::placeholders, or define BOOST_BIND_GLOBAL_PLACEHOLDERS to retain the current behavior.[m[K’
+[44.609s]    36 | [01;36m[KBOOST_PRAGMA_MESSAGE[m[K(
+[44.610s]       | [01;36m[K^~~~~~~~~~~~~~~~~~~~[m[K
+[44.746s] [ 92%] [32m[1mLinking CXX executable serial-test-timer[0m
+[45.496s] [ 92%] Built target serial-test-timer
+[45.853s] [100%] [32m[1mLinking CXX executable serial-test[0m
+[46.544s] [100%] Built target serial-test
+[46.596s] Invoked command in '/home/livinglabsrpi/robot_ws/build/serial' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/livinglabsrpi/robot_ws/build/serial -- -j4 -l4
+[46.607s] Invoking command in '/home/livinglabsrpi/robot_ws/build/serial': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/livinglabsrpi/robot_ws/build/serial
+[46.639s] -- Install configuration: ""
+[46.641s] -- Execute custom install script
+[46.645s] -- Symlinking: /home/livinglabsrpi/robot_ws/install/serial/lib/libserial.a
+[46.680s] -- Symlinking: /home/livinglabsrpi/robot_ws/install/serial/include/serial/serial.h
+[46.715s] -- Symlinking: /home/livinglabsrpi/robot_ws/install/serial/include/serial/v8stdint.h
+[46.750s] -- Symlinking: /home/livinglabsrpi/robot_ws/install/serial/share/serial/environment/library_path.sh
+[46.785s] -- Symlinking: /home/livinglabsrpi/robot_ws/install/serial/share/serial/environment/library_path.dsv
+[46.821s] -- Symlinking: /home/livinglabsrpi/robot_ws/install/serial/share/ament_index/resource_index/package_run_dependencies/serial
+[46.856s] -- Symlinking: /home/livinglabsrpi/robot_ws/install/serial/share/ament_index/resource_index/parent_prefix_path/serial
+[46.891s] -- Symlinking: /home/livinglabsrpi/robot_ws/install/serial/share/serial/environment/ament_prefix_path.sh
+[46.926s] -- Symlinking: /home/livinglabsrpi/robot_ws/install/serial/share/serial/environment/ament_prefix_path.dsv
+[46.960s] -- Symlinking: /home/livinglabsrpi/robot_ws/install/serial/share/serial/environment/path.sh
+[46.996s] -- Symlinking: /home/livinglabsrpi/robot_ws/install/serial/share/serial/environment/path.dsv
+[47.032s] -- Symlinking: /home/livinglabsrpi/robot_ws/install/serial/share/serial/local_setup.bash
+[47.067s] -- Symlinking: /home/livinglabsrpi/robot_ws/install/serial/share/serial/local_setup.sh
+[47.102s] -- Symlinking: /home/livinglabsrpi/robot_ws/install/serial/share/serial/local_setup.zsh
+[47.139s] -- Symlinking: /home/livinglabsrpi/robot_ws/install/serial/share/serial/local_setup.dsv
+[47.173s] -- Symlinking: /home/livinglabsrpi/robot_ws/install/serial/share/serial/package.dsv
+[47.208s] -- Symlinking: /home/livinglabsrpi/robot_ws/install/serial/share/ament_index/resource_index/packages/serial
+[47.244s] -- Symlinking: /home/livinglabsrpi/robot_ws/install/serial/share/serial/cmake/ament_cmake_export_include_directories-extras.cmake
+[47.280s] -- Symlinking: /home/livinglabsrpi/robot_ws/install/serial/share/serial/cmake/ament_cmake_export_libraries-extras.cmake
+[47.314s] -- Symlinking: /home/livinglabsrpi/robot_ws/install/serial/share/serial/cmake/serialConfig.cmake
+[47.359s] -- Symlinking: /home/livinglabsrpi/robot_ws/install/serial/share/serial/cmake/serialConfig-version.cmake
+[47.400s] -- Symlinking: /home/livinglabsrpi/robot_ws/install/serial/share/serial/package.xml
+[47.458s] Invoked command in '/home/livinglabsrpi/robot_ws/build/serial' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/livinglabsrpi/robot_ws/build/serial
